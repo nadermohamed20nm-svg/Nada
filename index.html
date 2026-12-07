@@ -473,7 +473,7 @@
       feedbackEl.textContent = '';
       updatePinDisplay();
 
-      // If 4 digits entered and matches 1509, give subtle visual cue on lock icon
+      // If 4 digits entered and matches 1599, give subtle visual cue on lock icon
       if (enteredPin.length === 4 && enteredPin === SECRET_CODE) {
         feedbackEl.textContent = 'كلمة السر صحيحة! اضغطي على القفل أو انتظري لحظة... 🔓';
         feedbackEl.className = 'h-6 text-xs sm:text-sm font-bold text-emerald-300 mb-4';
